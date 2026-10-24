@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TaskFlow - Dashboard</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header>
+    <h1>TaskFlow</h1>
+    <nav>
+      <a href="/">Tasks</a>
+      <a href="/dashboard" class="active">Dashboard</a>
+    </nav>
+  </header>
+  <main>
+    <section>
+      <h2>Summary</h2>
+      <div class="summary-card">
+        <div class="big-number" id="completed-count">-</div>
+        <div>Completed this week</div>
+        <div class="meta" id="last-refresh"></div>
+      </div>
+      <button onclick="loadSummary()">Refresh</button>
+    </section>
+  </main>
+  <script src="/dashboard.js"></script>
+</body>
+</html>
