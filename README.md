@@ -1,4 +1,10 @@
-# TaskFlow Demo 2
+# Technical Diagnosis | TaskFlow
+
+Independent synthetic diagnostic fixture. Source inspection shows that the dashboard count filters completed tasks on created_at while the weekly list filters on updated_at; the dashboard also refreshes a periodic cache separately from writes. These are two distinct plausible mechanisms behind the discrepancy. This repository retains the incident for investigation; no repair or new test result is claimed here.
+
+[Rango B evidence index](https://github.com/SintaraAMV/rango-b-hub) · [Sintara Studios technical services](https://sintara-studios.com/rango-b)
+
+## Original technical documentation
 
 **This is a synthetic demonstration case** for a technical diagnostic exercise.
 
@@ -9,7 +15,6 @@ A small team task management application with a tasks list and a dashboard summa
 Requires Node.js 18 or higher.
 
 ```bash
-cd taskflow-demo2
 npm install
 ```
 
